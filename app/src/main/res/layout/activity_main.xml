@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="2dp">
+
+        <ImageView
+            android:id="@+id/imgLala"
+            android:layout_width="match_parent"
+            android:layout_height="600dp"
+            android:src="@drawable/lala" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <Button
+                android:id="@+id/btnGeneros"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Géneros"
+                android:backgroundTint="@color/pink_button"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnPlaylist"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Playlist"
+                android:backgroundTint="@color/pink_button"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnRecomendacion"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Recomendación"
+                android:backgroundTint="@color/pink_button"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnFavoritos"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Favoritos"
+                android:backgroundTint="@color/pink_button"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnAcercaDe"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Acerca de..."
+            android:backgroundTint="@color/pink_button"
+
+            android:textColor="#FFFFFF" />
+
+
+        <TextView
+            android:id="@+id/txtFooter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CotquiiBook's - 2026 - Desarrollo Móvil"
+            android:textSize="10sp"
+            android:gravity="center"
+            android:layout_marginBottom="35dp" />
+
+    </LinearLayout>
+
+</ScrollView>

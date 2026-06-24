@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/imgRecomendaciones"
+            android:layout_width="348dp"
+            android:layout_height="287dp"
+            android:src="@drawable/ttreco" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recomendaciones de libros"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:padding="20dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Del 1 al 10, ¿cuántas ganas tienes de leer hoy?" />
+
+        <Spinner
+            android:id="@+id/spGanas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Del 1 al 10, ¿qué tanto te emociona leer sobre fantasía, dragones o mundos mágicos?"
+            android:layout_marginTop="15dp" />
+
+        <Spinner
+            android:id="@+id/spDragones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Del 1 al 10, ¿qué tanto quieres una historia con misterio, miedo o suspenso?"
+            android:layout_marginTop="15dp" />
+
+        <Spinner
+            android:id="@+id/spSuspenso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/btnRecomendar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recomendar libro"
+            android:backgroundTint="@color/pink_button"
+            android:layout_marginTop="20dp" />
+
+        <ImageView
+            android:id="@+id/imgLibro"
+            android:layout_width="240dp"
+            android:layout_height="240dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/recofav" />
+
+        <ProgressBar
+            android:id="@+id/progresoLectura"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:max="100"
+            android:progress="0"
+            android:layout_marginTop="20dp"
+            android:progressTint="#E75480"
+            android:progressBackgroundTint="#F8C8DC" />
+
+        <TextView
+            android:id="@+id/tvProgreso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Emoción por la lectura: 0%"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:id="@+id/tvResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:layout_marginTop="20dp"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnReporte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ver reporte de lectura"
+            android:backgroundTint="@color/pink_button"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnRegresar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Regresar"
+            android:textSize="12sp"
+            android:minHeight="0dp"
+            android:minWidth="0dp"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:backgroundTint="@color/pink_button"
+            android:layout_gravity="end"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="15dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/txtFooter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CotquiiBook's - 2026 - Desarrollo Móvil"
+            android:textSize="10sp"
+            android:gravity="center"
+            android:layout_marginBottom="35dp" />
+
+    </LinearLayout>
+
+</ScrollView>
